@@ -582,9 +582,8 @@ MIT License. See [`LICENSE`](./LICENSE).
 
 ## Contact
 
-- GitHub: [christopher-altman](https://github.com/christopher-altman)
-- Website: [christopheraltman.com](https://www.christopheraltman.com)
-- Google Scholar: [profile](https://scholar.google.com/citations?user=tvwpCcgAAAAJ)
-- LinkedIn: [Altman](https://www.linkedin.com/in/Altman)
+[Frontier Research Lab](https://lab.christopheraltman.com) ・ [Continuation Observatory](https://continuationobservatory.org) ・ [Website](https://christopheraltman.com) ・ [GitHub](https://github.com/christopher-altman) ・ [Google Scholar](https://scholar.google.com/citations?user=tvwpCcgAAAAJ) ・ [Bio](https://th-pedia.org/wiki/Christopher_Altman) ・ [Email](mailto:x@christopheraltman.com)
+
+---
 
 **Quick read path:** [`artifacts/summary_sim.md`](./artifacts/summary_sim.md) → [`artifacts/summary_ibm.md`](./artifacts/summary_ibm.md) → [`docs/theory.md`](./docs/theory.md)
